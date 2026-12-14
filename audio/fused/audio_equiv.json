@@ -1,0 +1,71 @@
+{
+  "variant": "fused",
+  "seed": 20261124,
+  "items": [
+    {
+      "id": "smoke001",
+      "variant": "fused",
+      "path": "smoke001.wav",
+      "bytes": 265004,
+      "sha256": "5bce807e630c6feaca3ac0f6f780042f1a350c3ea5ab297f7246b27b9dc94c7c",
+      "content_type": "audio/wav",
+      "sample_rate": 24000,
+      "duration_s": 5.52,
+      "rms": 0.04530014097690582,
+      "text": "The quick brown fox jumps over the lazy dog near the riverbank at sunset.",
+      "frames": 132480
+    },
+    {
+      "id": "smoke002",
+      "variant": "fused",
+      "path": "smoke002.wav",
+      "bytes": 268844,
+      "sha256": "eec725300b23131f9eaa86ca295da986f6db335298b8fae48a2330f7631de977",
+      "content_type": "audio/wav",
+      "sample_rate": 24000,
+      "duration_s": 5.6,
+      "rms": 0.051954396069049835,
+      "text": "Welcome to the future of text-to-speech synthesis in production systems.",
+      "frames": 134400
+    },
+    {
+      "id": "smoke003",
+      "variant": "fused",
+      "path": "smoke003.wav",
+      "bytes": 257324,
+      "sha256": "abe26e56f556c53173746ca9d407a15dc0c0eaaa58ec07c81392599bc63da035",
+      "content_type": "audio/wav",
+      "sample_rate": 24000,
+      "duration_s": 5.36,
+      "rms": 0.038902249187231064,
+      "text": "Yesterday the team finished rolling out the new authentication flow.",
+      "frames": 128640
+    },
+    {
+      "id": "smoke004",
+      "variant": "fused",
+      "path": "smoke004.wav",
+      "bytes": 238124,
+      "sha256": "f9e7fbb9eaae58df9add4d4cb905a173059382391b20528307cceabaa2973ea7",
+      "content_type": "audio/wav",
+      "sample_rate": 24000,
+      "duration_s": 4.96,
+      "rms": 0.05098753422498703,
+      "text": "She walked carefully across the wet cobblestones, careful not to slip.",
+      "frames": 119040
+    },
+    {
+      "id": "smoke005",
+      "variant": "fused",
+      "path": "smoke005.wav",
+      "bytes": 226604,
+      "sha256": "f8d92eb69a43cde76804db78ba1a6d85822cbc7211212806a8fadbaee3a5c309",
+      "content_type": "audio/wav",
+      "sample_rate": 24000,
+      "duration_s": 4.72,
+      "rms": 0.04205232858657837,
+      "text": "The conference call is scheduled for nine in the morning, Pacific time.",
+      "frames": 113280
+    }
+  ]
+}

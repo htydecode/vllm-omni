@@ -1,0 +1,19 @@
+vllm-omni==0.34.0
+vllm==0.34.0
+torch 2.14.0+cu130 cuda 13.0
+device NVIDIA A10 cc 8 6 mem_GB 11.0
+Driver Version                            : 535.104.05
+talker_config.code_predictor_config.hidden_size = 1024
+talker_config.code_predictor_config.intermediate_size = 3072
+talker_config.code_predictor_config.num_attention_heads = 16
+talker_config.code_predictor_config.num_code_groups = 16
+talker_config.code_predictor_config.num_hidden_layers = 5
+talker_config.code_predictor_config.vocab_size = 2048
+talker_config.hidden_size = 1024
+talker_config.intermediate_size = 3072
+talker_config.num_attention_heads = 16
+talker_config.num_code_groups = 16
+talker_config.num_hidden_layers = 28
+talker_config.vocab_size = 3072
+VLLM_BUILD_COMMIT=62d4bc3c7e33b1b6c906e233e6af2d3506c482ca
+VLLM_IMAGE_TAG=vllm/vllm-openai:v0.34.0

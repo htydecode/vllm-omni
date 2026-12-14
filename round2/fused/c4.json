@@ -1,0 +1,166 @@
+{
+  "date": "20261125-094945",
+  "endpoint_type": "openai-audio-speech",
+  "backend": "openai-audio-speech",
+  "label": null,
+  "model_id": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+  "tokenizer_id": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+  "num_prompts": 20,
+  "request_rate": "inf",
+  "burstiness": 1.0,
+  "max_concurrency": 4,
+  "duration": 24.79237489402294,
+  "completed": 20,
+  "failed": 0,
+  "total_input_tokens": 295,
+  "total_output_tokens": 0,
+  "request_throughput": 0.806699643962777,
+  "request_goodput": null,
+  "output_throughput": 0.0,
+  "total_token_throughput": 11.898819748450961,
+  "total_audio_duration_s": 111.12,
+  "total_audio_frames": 2666880,
+  "audio_throughput": 4.482023221857189,
+  "total_images": 0,
+  "image_throughput": 0.0,
+  "average_pixels_per_image": 0.0,
+  "mean_denoise_step_latency_ms": 0.0,
+  "total_video_duration_s": 0,
+  "total_video_frames": 0,
+  "video_throughput": 0.0,
+  "mean_video_rtf": 0.0,
+  "median_video_rtf": 0.0,
+  "percentiles_video_rtf": [
+    [
+      99.0,
+      0.0
+    ]
+  ],
+  "mean_video_generation_ms": 0.0,
+  "median_video_generation_ms": 0.0,
+  "percentiles_video_generation_ms": [
+    [
+      99.0,
+      0.0
+    ]
+  ],
+  "mean_peak_memory_mb": 0.0,
+  "median_peak_memory_mb": 0.0,
+  "percentiles_peak_memory_mb": [
+    [
+      99.0,
+      0.0
+    ]
+  ],
+  "stage_durations_mean": {},
+  "stage_durations_p50": {},
+  "stage_durations_p99": {},
+  "max_output_tokens_per_s": 0.0,
+  "max_concurrent_requests": 6,
+  "rtfx": 0.0,
+  "num_ttft_samples": 20,
+  "num_tpot_samples": 0,
+  "num_itl_samples": 0,
+  "num_audio_ttfp_samples": 20,
+  "num_audio_rtf_samples": 20,
+  "benchmark_end_time": "2026-11-25T09:49:45.665866",
+  "timed_out_requests": 0,
+  "cancelled_after_timeout_requests": 0,
+  "request_audio_metrics": [
+    {
+      "audio_duration_s": 6.0,
+      "audio_latency_s": 5.112162843346596
+    },
+    {
+      "audio_duration_s": 5.44,
+      "audio_latency_s": 2.5307148098945618
+    },
+    {
+      "audio_duration_s": 5.68,
+      "audio_latency_s": 1.332483246922493
+    },
+    {
+      "audio_duration_s": 5.52,
+      "audio_latency_s": 3.779789611697197
+    },
+    {
+      "audio_duration_s": 3.52,
+      "audio_latency_s": 4.580822288990021
+    },
+    {
+      "audio_duration_s": 6.24,
+      "audio_latency_s": 4.7468187510967255
+    },
+    {
+      "audio_duration_s": 4.72,
+      "audio_latency_s": 4.547549322247505
+    },
+    {
+      "audio_duration_s": 5.76,
+      "audio_latency_s": 4.509457007050514
+    },
+    {
+      "audio_duration_s": 6.8,
+      "audio_latency_s": 5.2382542341947556
+    },
+    {
+      "audio_duration_s": 4.96,
+      "audio_latency_s": 4.957196310162544
+    },
+    {
+      "audio_duration_s": 5.6,
+      "audio_latency_s": 5.1531039625406265
+    },
+    {
+      "audio_duration_s": 6.08,
+      "audio_latency_s": 5.184071853756905
+    },
+    {
+      "audio_duration_s": 6.08,
+      "audio_latency_s": 4.976621329784393
+    },
+    {
+      "audio_duration_s": 4.56,
+      "audio_latency_s": 4.973561942577362
+    },
+    {
+      "audio_duration_s": 5.28,
+      "audio_latency_s": 4.892011597752571
+    },
+    {
+      "audio_duration_s": 4.96,
+      "audio_latency_s": 4.6999751329422
+    },
+    {
+      "audio_duration_s": 5.36,
+      "audio_latency_s": 4.579726815223694
+    },
+    {
+      "audio_duration_s": 6.32,
+      "audio_latency_s": 4.875881314277649
+    },
+    {
+      "audio_duration_s": 5.2,
+      "audio_latency_s": 4.889481961727142
+    },
+    {
+      "audio_duration_s": 7.04,
+      "audio_latency_s": 5.280160456895828
+    }
+  ],
+  "mean_e2el_ms": 4543.066101521254,
+  "median_e2el_ms": 4883.172363042831,
+  "p99_e2el_ms": 5272.915609627962,
+  "mean_audio_rtf": 0.8343576758004032,
+  "median_audio_rtf": 0.8523352687786284,
+  "p99_audio_rtf": 1.26134142206248,
+  "mean_audio_ttfp_ms": 3308.9441388845444,
+  "median_audio_ttfp_ms": 3685.4928359389305,
+  "p99_audio_ttfp_ms": 3931.7738725245,
+  "mean_audio_duration_s": 5.556,
+  "median_audio_duration_s": 5.56,
+  "p99_audio_duration_s": 6.9944,
+  "mean_audio_underrun_s": 0.3721919496357441,
+  "median_audio_underrun_s": 0.36858743995428084,
+  "p99_audio_underrun_s": 0.40194708824157716
+}
