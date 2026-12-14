@@ -1,0 +1,86 @@
+{
+  "baseline_audio": [
+    {
+      "case": "serial-1",
+      "ok": true,
+      "first_audio_ms_from_send_start": 6800,
+      "output_bytes": 249600,
+      "output_sample_rate_hz": 24000,
+      "output_s": 5.2,
+      "response_terminal_event": "response.done",
+      "response_status": "completed"
+    },
+    {
+      "case": "serial-2",
+      "ok": true,
+      "first_audio_ms_from_send_start": 3660,
+      "output_bytes": 249600,
+      "output_sample_rate_hz": 24000,
+      "output_s": 5.2,
+      "response_terminal_event": "response.done",
+      "response_status": "completed"
+    }
+  ],
+  "target": {
+    "pid": 70151,
+    "wrapper": 281451027461760,
+    "descriptor": "BatchDescriptor(num_tokens=1, num_reqs=None, uniform=False, num_active_loras=0)"
+  },
+  "mode": "serial",
+  "armed_audio": [
+    {
+      "case": "serial-1",
+      "ok": true,
+      "first_audio_ms_from_send_start": 3674,
+      "output_bytes": 249600,
+      "output_sample_rate_hz": 24000,
+      "output_s": 5.2,
+      "response_terminal_event": "response.done",
+      "response_status": "completed"
+    },
+    {
+      "case": "serial-2",
+      "ok": true,
+      "first_audio_ms_from_send_start": 3669,
+      "output_bytes": 249600,
+      "output_sample_rate_hz": 24000,
+      "output_s": 5.2,
+      "response_terminal_event": "response.done",
+      "response_status": "completed"
+    }
+  ],
+  "trace": [
+    {
+      "descriptor": "BatchDescriptor(num_tokens=1, num_reqs=None, uniform=False, num_active_loras=0)",
+      "entry": "captured",
+      "event": "miss",
+      "injected": true,
+      "pid": 70151,
+      "time_ns": 1797248097011421676,
+      "wrapper": 281451027461760
+    },
+    {
+      "descriptor": "BatchDescriptor(num_tokens=1, num_reqs=None, uniform=False, num_active_loras=0)",
+      "elapsed_ms": 12.92,
+      "entry": "captured",
+      "event": "capture_returned",
+      "graph": 281450464394224,
+      "pid": 70151,
+      "time_ns": 1797248097024449692,
+      "wrapper": 281451027461760
+    },
+    {
+      "descriptor": "BatchDescriptor(num_tokens=1, num_reqs=None, uniform=False, num_active_loras=0)",
+      "elapsed_ms": 0.625,
+      "entry": "captured",
+      "event": "replay_returned",
+      "graph": 281450464394224,
+      "pid": 70151,
+      "time_ns": 1797248097947399597,
+      "wrapper": 281451027461760
+    }
+  ],
+  "result": "PASS",
+  "health_after_replay_http_status": 200,
+  "date_utc": "2026-12-14"
+}
